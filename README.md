@@ -578,7 +578,7 @@ does not replace professional legal advice.
 
 ---
 
-## 👥 Project Team
+## 👥 Project Team Members
 
 <div align="center">
 
@@ -593,7 +593,7 @@ does not replace professional legal advice.
 | **Dushyant Sharma** |
 | **Dhruv Kaushik** |
 | **Divyanshu Bansal** |
-| **Devyansh Veer Singh** |
+| **Divyansh Veer Singh** |
 
 ### Project Mentor
 
