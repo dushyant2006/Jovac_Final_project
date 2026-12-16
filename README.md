@@ -592,7 +592,7 @@ does not replace professional legal advice.
 |:---:|
 | **Dushyant Sharma** |
 | **Dhruv Kaushik** |
-| **Divyanshu Goyal** |
+| **Divyanshu Bansal** |
 | **Devyansh Veer Singh** |
 
 ### Project Mentor
