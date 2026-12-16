@@ -348,8 +348,8 @@ LexGraph is a legal research assistance platform, not a substitute for professio
 |---|
 | Dushyant Sharma |
 | Dhruv Kaushik |
-| Divyanshu Goyal |
-| Devyansh Veer Singh |
+| Divyanshu Bansal |
+| Divyansh Veer Singh |
 
 ### Project Mentor
 
