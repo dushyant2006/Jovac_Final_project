@@ -1,0 +1,34 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Cache and logs
+.cache/
+*.log
+
+# Local data
+data/
+uploads/
+LexGraph_Source.txt
+
+# Operating system
+.DS_Store
+Thumbs.db
